@@ -61,3 +61,8 @@ Detailed information about the architecture and security guidelines is available
 
 - [Website Documentation](documentation/documentation.md)
 - [Security Requirements](documentation/readme.reqs.md)
+
+
+## Versions
+
+- v1.0.0 - initial version
