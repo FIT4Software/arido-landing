@@ -20,7 +20,7 @@ a {
 html {
   scroll-behavior: smooth;
   overflow-x: hidden;
-  background-color: #ffffff; /* shortcut: fondo fijo para no heredar el negro del navegador en modo oscuro */
+  color-scheme: light; /* fondo del lienzo claro en modo oscuro, sin tapar el fondo del body */
 }
 
 body {
